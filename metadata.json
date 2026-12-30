@@ -1,0 +1,6 @@
+{
+  "name": "Timber Trek: Idle Lumberjack",
+  "description": "Play Timber Trek: Idle Lumberjack free online! Chop trees, build sawmills and quarries, hire cute beavers, and grow your cozy pixel village on PC or mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
